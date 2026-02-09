@@ -1,0 +1,136 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  line-height: 1.5;
+  color: black;
+  background: linear-gradient(135deg, #b7deed 0%,#71ceef 40%,#21b4e2 52%,#21b4e2 52%,#b7deed 100%);
+}
+header {
+  background-color: rgb(238, 76, 165);
+  color: whitesmoke;
+  text-align: center;
+  padding: 20px;
+  
+}
+nav a {
+  text-decoration: none;
+  font-weight: bold;
+  margin: 0 20px;
+  color: whitesmoke;
+}
+nav a:hover {
+  color: black;
+  font-style: italic;
+}
+header:hover {
+  font-style: italic;
+  color: rgb(8, 7, 0);
+}
+div img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 3px solid black;
+  margin: 20px;
+}
+
+div {
+  margin: 15px;
+}
+div span {
+  color: brown;
+}
+.abt{
+ text-align: center;
+}
+.about {
+  font-family: 'Times New Roman', Times, serif;
+  display:flex;
+  text-align: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  
+  }
+
+
+.abt:hover{
+    text-transform: uppercase;
+    color: rgb(255, 253, 253);
+}
+.keyskill{
+    text-align: center;
+}
+.keyskill:hover{
+    text-transform: uppercase;
+    color: beige;
+}
+.softskill{
+    margin-left: 45px;
+    flex-wrap: wrap;
+    color: darkred;
+    gap: 15px;
+    display: flex;
+}
+
+.projects {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 90%;
+  margin: auto;
+}
+.prj:hover{
+    color: white;
+}
+.project-card {
+  background-color: whitesmoke;
+  padding: 15px;
+  border-radius: 15px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 1);
+  transition: transform 0.3s;
+}
+section h2,
+div h2 {
+  text-align: center;
+  margin-left: 15px;
+}
+.project-card:hover {
+  transform: scale(1.05);
+}
+.contact{
+  
+  text-align: center;
+}
+.form{
+  margin-left: 35%;
+  border-radius: 10px;
+}
+
+input[type="text"],input[type="tel"],input[type="email"]
+{
+  height: 20px;
+  width: 50%;
+
+}
+select
+{
+  height: 20px;
+  width: 50%;
+  color: red;
+}
+input[type="submit"]
+{
+  margin-left: 50%;
+  background-color: aqua;
+  border-radius: 10px;
+  padding: 5px;
+}
+label
+{
+  display: block;
+}
+footer{
+    text-align: center;
+}
